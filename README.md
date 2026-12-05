@@ -1,6 +1,6 @@
 # Omarchy config reference
 
-Saved on 2026-10-02 from this machine's active user config.
+Saved on 2026-12-05 from this machine's active user config, on Omarchy 4.6.
 The `.config/` directory contains only files that differ from the installed
 Omarchy config templates.
 The files are exact copies, including the template comments.
@@ -14,10 +14,11 @@ files in this repo were removed. Git history keeps the previous repo contents.
 | File | Changes |
 | --- | --- |
 | `.config/hypr/bindings.lua` | Mac-style app shortcuts, clipboard access, YouTube Music, and mouse bindings. |
+| `.config/hypr/hyprland.lua` | Omarchy's default touchpad gestures turned off, so the gesture in `input.lua` is the only one. |
 | `.config/hypr/input.lua` | Alt/Super swap, touchscreen disabled, touchpad settings, and workspace gestures. |
 | `.config/hypr/looknfeel.lua` | Inner gaps of 2 and outer gaps of 4. |
-| `.config/hypr/monitors.lua` | Monitor scale of 1.6 and GDK scale of 2. |
-| `.config/omarchy/shell.json` | 12-hour clock with AM/PM and a Tailscale bar item. |
+| `.config/hypr/monitors.lua` | Monitor scale of 1.6. Omarchy 4.6 sets a GDK scale of 2 by default. |
+| `.config/omarchy/shell.json` | 12-hour clock with AM/PM, Elsewhen world clocks, Tailscale, Superwhisper, and MV7+ bar items, and a hidden dock. The shell doesn't merge this file with the defaults, so it holds the full config. |
 | `.config/ghostty/config` | Font size of 11. |
 
 ## Sensel touchpad
@@ -68,7 +69,7 @@ WhatsApp, and Google Messages are disabled. Super+Shift+C is reused above.
 - Built-in trackpad pointer sensitivity is 0.1.
 - Workspace swipe inversion is disabled. Distance is 200, cancel ratio is
   0.35, and minimum speed to force a change is 10.
-- Caps Lock remains the Compose key.
+- Caps Lock is the Compose key. Omarchy 4.6 uses Shift+Caps Lock by default.
 
 ## Use this copy
 
