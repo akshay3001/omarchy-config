@@ -28,7 +28,7 @@
 -- o.bind("SUPER + H", nil, "voxtype record toggle")
 -- o.bind("SUPER + PERIOD", nil, "omarchy-shell shell toggle omarchy.emojis")
 
--- Free Super+W for Close tab. Omarchy also binds Super+Q to close window.
+-- Move the close-window shortcut from Super+W to Super+Q.
 hl.unbind("SUPER + W")
 
 -- Forward Mac-style app shortcuts to the focused window. Send key down/up
@@ -53,7 +53,7 @@ hl.unbind("SUPER + T") -- was: toggle window floating/tiling
 hl.unbind("SUPER + L") -- was: toggle workspace layout
 
 o.bind("SUPER + T", "New tab", send_shortcut("CTRL", "T"))
-o.bind("SUPER + SHIFT + T", "Reopen closed tab", send_shortcut("CTRL SHIFT", "T"))
+o.rebind("SUPER + SHIFT + T", "Reopen closed tab", send_shortcut("CTRL SHIFT", "T"))
 o.bind("SUPER + W", "Close tab", send_shortcut("CTRL", "W"))
 o.bind("SUPER + L", "Address bar", send_shortcut("CTRL", "L"))
 o.bind("SUPER + R", "Reload", send_shortcut("CTRL", "R"))
