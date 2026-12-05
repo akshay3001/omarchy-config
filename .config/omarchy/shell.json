@@ -96,7 +96,16 @@
     "position": "top"
   },
   "dock": {
-    "visibility": "hidden"
+    "pinned": [
+      "folio",
+      "omarchy-browser",
+      "omarchy-terminal",
+      "omarchy-agent",
+      "omacalc",
+      "omawrite",
+      "Game Vibes"
+    ],
+    "visibility": "off"
   },
   "idle": {
     "lock": 300,

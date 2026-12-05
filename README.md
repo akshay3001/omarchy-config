@@ -18,7 +18,7 @@ files in this repo were removed. Git history keeps the previous repo contents.
 | `.config/hypr/input.lua` | Alt/Super swap, touchscreen disabled, touchpad settings, and workspace gestures. |
 | `.config/hypr/looknfeel.lua` | Inner gaps of 2 and outer gaps of 4. |
 | `.config/hypr/monitors.lua` | Monitor scale of 1.6. Omarchy 4.6 sets a GDK scale of 2 by default. |
-| `.config/omarchy/shell.json` | 12-hour clock with AM/PM, Elsewhen world clocks, Tailscale, Superwhisper, and MV7+ bar items, and a hidden dock. The shell doesn't merge this file with the defaults, so it holds the full config. |
+| `.config/omarchy/shell.json` | 12-hour clock with AM/PM, Elsewhen world clocks, Tailscale, Superwhisper, and MV7+ bar items, and the dock turned off. The shell doesn't merge this file with the defaults, so it holds the full config. |
 | `.config/ghostty/config` | Font size of 11. |
 
 ## Sensel touchpad
